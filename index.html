@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Full Stack Portfolio | CET138</title>
+  <meta name="description" content="Junior full stack developer portfolio with live HTML, CSS, Bootstrap and JavaScript examples.">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500&family=Sora:wght@500;700&display=swap" rel="stylesheet">
+  <link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <nav class="navbar navbar-expand-md sticky-top site-nav" aria-label="Main">
+    <div class="container">
+      <a class="navbar-brand" href="#top">Your Name</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav" aria-controls="nav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="nav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#fullstack">Full stack</a></li>
+          <li class="nav-item"><a class="nav-link" href="#html">HTML</a></li>
+          <li class="nav-item"><a class="nav-link" href="#css">CSS</a></li>
+          <li class="nav-item"><a class="nav-link" href="#bootstrap">Bootstrap</a></li>
+          <li class="nav-item"><a class="nav-link" href="#javascript">JavaScript</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero" id="top">
+    <div class="container">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-7">
+          <p class="hero-kicker">Junior full stack developer portfolio · CET138</p>
+          <h1>I build web applications from the browser to the database.</h1>
+          <p class="lead">Every section below has a working example you can use, plus an explanation of how it works.</p>
+          <a href="#fullstack" class="btn btn-accent btn-lg">Start with the big picture</a>
+        </div>
+        <div class="col-lg-5">
+          <nav class="contents" aria-label="Portfolio contents">
+            <h2>What’s inside</h2>
+            <ol>
+              <li><a href="#fullstack">What is full stack development?</a></li>
+              <li><a href="#html">HTML</a></li>
+              <li><a href="#css">CSS</a></li>
+              <li><a href="#bootstrap">Bootstrap framework</a></li>
+              <li><a href="#javascript">JavaScript</a></li>
+            </ol>
+          </nav>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- 1. FULL STACK -->
+    <section id="fullstack" class="section">
+      <div class="container">
+        <h2>What is full stack development?</h2>
+        <p class="section-intro">Full stack development means building every layer of a web application: what people see, the logic that runs on a server, and the database that stores the data.</p>
+        <div class="row g-4">
+          <div class="col-lg-7">
+            <div class="demo" aria-labelledby="fs-demo">
+              <h3 id="fs-demo">Demo: follow a request through the stack</h3>
+              <div class="flow" id="flow">
+                <div class="flow-step" data-step="0"><strong>Browser</strong><span>Front end</span></div>
+                <div class="flow-arrow" aria-hidden="true">→</div>
+                <div class="flow-step" data-step="1"><strong>Server</strong><span>Back end</span></div>
+                <div class="flow-arrow" aria-hidden="true">→</div>
+                <div class="flow-step" data-step="2"><strong>Database</strong><span>Storage</span></div>
+              </div>
+              <p id="flowStatus" class="flow-status" role="status" aria-live="polite">Press the button to simulate someone opening their profile page.</p>
+              <button class="btn btn-accent" id="flowBtn" type="button">Send request</button>
+              <hr>
+              <div class="btn-group" role="group" aria-label="Choose a layer">
+                <button type="button" class="btn btn-outline-dark active" data-layer="front">Front end</button>
+                <button type="button" class="btn btn-outline-dark" data-layer="back">Back end</button>
+                <button type="button" class="btn btn-outline-dark" data-layer="data">Database</button>
+              </div>
+              <p id="layerText" class="mt-3 mb-0"></p>
+            </div>
+          </div>
+          <div class="col-lg-5">
+            <div class="explain">
+              <h3>How it works</h3>
+              <p>The animation steps through the three layers using JavaScript timers. The layer buttons swap the text shown without reloading the page.</p>
+              <h3>What it demonstrates</h3>
+              <p>A request goes from the browser to the server, the server asks the database for data, and the answer travels back to be displayed. A full stack developer understands and can build all three parts, and how they connect.</p>
+              <h3>My stack</h3>
+              <p class="mb-0">HTML, CSS, Bootstrap and JavaScript on the front end, with a server and database for the back end.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. HTML -->
+    <section id="html" class="section alt">
+      <div class="container">
+        <h2>HTML</h2>
+        <p class="section-intro">HTML gives a page its structure and meaning: headings, paragraphs, lists, links, forms and images.</p>
+        <div class="row g-4">
+          <div class="col-lg-7">
+            <div class="demo">
+              <h3>Demo: live HTML editor</h3>
+              <label for="htmlInput" class="form-label">Edit the HTML</label>
+              <textarea id="htmlInput" class="form-control code-input" rows="8" spellcheck="false"></textarea>
+              <p class="form-label mt-3 mb-1">Result</p>
+              <iframe id="htmlPreview" title="HTML preview" sandbox class="preview"></iframe>
+            </div>
+          </div>
+          <div class="col-lg-5">
+            <div class="explain">
+              <h3>How it works</h3>
+              <p>Each keystroke copies the textarea text into an iframe’s <code>srcdoc</code>, so the browser re-renders it instantly. The iframe is sandboxed so pasted code cannot run scripts.</p>
+              <h3>What it demonstrates</h3>
+              <ul>
+                <li><code>&lt;h1&gt;</code> to <code>&lt;h6&gt;</code> give headings a clear hierarchy.</li>
+                <li><code>&lt;ul&gt;</code> and <code>&lt;li&gt;</code> build lists.</li>
+                <li><code>&lt;a href&gt;</code> creates links between pages.</li>
+                <li>Semantic tags such as <code>&lt;header&gt;</code>, <code>&lt;nav&gt;</code>, <code>&lt;main&gt;</code> and <code>&lt;section&gt;</code> help screen readers and search engines. This whole portfolio is built with them.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. CSS -->
+    <section id="css" class="section">
+      <div class="container">
+        <h2>CSS</h2>
+        <p class="section-intro">CSS controls how HTML looks: colour, spacing, shape, layout and responsiveness.</p>
+        <div class="row g-4">
+          <div class="col-lg-7">
+            <div class="demo">
+              <h3>Demo: style playground</h3>
+              <div class="css-stage" id="cssStage" aria-label="Styled boxes preview">
+                <div class="css-item">Box 1</div><div class="css-item">Box 2</div><div class="css-item">Box 3</div>
+              </div>
+              <div class="row g-3 mt-1">
+                <div class="col-sm-6"><label for="cRadius" class="form-label">Border radius: <output id="oRadius">12</output>px</label><input type="range" class="form-range" id="cRadius" min="0" max="50" value="12"></div>
+                <div class="col-sm-6"><label for="cShadow" class="form-label">Shadow blur: <output id="oShadow">20</output>px</label><input type="range" class="form-range" id="cShadow" min="0" max="50" value="20"></div>
+                <div class="col-sm-6"><label for="cGap" class="form-label">Gap: <output id="oGap">16</output>px</label><input type="range" class="form-range" id="cGap" min="0" max="48" value="16"></div>
+                <div class="col-sm-3"><label for="cColor" class="form-label">Colour</label><input type="color" class="form-control form-control-color" id="cColor" value="#2f5bff"></div>
+                <div class="col-sm-3"><label for="cJustify" class="form-label">Align</label>
+                  <select id="cJustify" class="form-select"><option>flex-start</option><option selected>center</option><option>space-between</option><option>flex-end</option></select></div>
+              </div>
+              <p class="form-label mt-3 mb-1">Generated CSS</p>
+              <pre class="code-out" id="cssOut"></pre>
+            </div>
+          </div>
+          <div class="col-lg-5">
+            <div class="explain">
+              <h3>How it works</h3>
+              <p>Each control changes a CSS property on the boxes through JavaScript, and the generated CSS underneath shows the exact rules in use.</p>
+              <h3>What it demonstrates</h3>
+              <ul>
+                <li><strong>Box model:</strong> padding, borders and radius.</li>
+                <li><strong>Flexbox:</strong> <code>display: flex</code>, <code>justify-content</code> and <code>gap</code> arrange items in a row.</li>
+                <li><strong>Visual effects:</strong> <code>box-shadow</code> and colours.</li>
+                <li><strong>Responsive design:</strong> this site’s <code>style.css</code> uses custom properties and media queries, so resize the window to see it adapt.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. BOOTSTRAP -->
+    <section id="bootstrap" class="section alt">
+      <div class="container">
+        <h2>Bootstrap framework</h2>
+        <p class="section-intro">Bootstrap is a CSS and JavaScript framework of ready-made classes and components that speeds up building responsive pages.</p>
+        <div class="row g-4">
+          <div class="col-lg-7">
+            <div class="demo">
+              <h3>Demo: the 12-column grid</h3>
+              <label for="gridPick" class="form-label">Choose a layout</label>
+              <select id="gridPick" class="form-select mb-3">
+                <option value="0">Three equal columns</option>
+                <option value="1">Two equal columns</option>
+                <option value="2">Sidebar and content</option>
+                <option value="3">Four columns</option>
+              </select>
+              <div class="row g-2" id="gridDemo"></div>
+              <p class="small mt-2">Classes used: <code id="gridCode"></code>. Make the window narrower than 768px and the columns stack.</p>
+              <hr>
+              <h3>Demo: components</h3>
+              <div id="alertHolder"></div>
+              <div class="d-flex flex-wrap gap-2">
+                <button class="btn btn-primary" id="alertBtn" type="button">Show alert</button>
+                <button class="btn btn-outline-secondary" type="button" data-bs-toggle="modal" data-bs-target="#demoModal">Open modal</button>
+                <span class="badge text-bg-success align-self-center">Badge</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-5">
+            <div class="explain">
+              <h3>How it works</h3>
+              <p>Bootstrap is loaded from a CDN in <code>index.html</code>. The columns above use classes like <code>col-md-4</code>, and the alert and modal use Bootstrap’s JavaScript bundle.</p>
+              <h3>What it demonstrates</h3>
+              <ul>
+                <li>The grid: 12 columns per <code>row</code>, with breakpoints such as <code>col-md-</code>.</li>
+                <li>Components: navbar, buttons, forms, alerts, modal and badge, all used on this page.</li>
+                <li>Utilities: spacing and flex helpers like <code>mt-3</code>, <code>d-flex</code> and <code>gap-2</code>.</li>
+                <li>This page’s layout (container, row, columns) is built entirely with Bootstrap.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. JAVASCRIPT -->
+    <section id="javascript" class="section">
+      <div class="container">
+        <h2>JavaScript</h2>
+        <p class="section-intro">JavaScript makes pages interactive: it reacts to events, changes the page and stores data.</p>
+        <div class="row g-4">
+          <div class="col-lg-7">
+            <div class="demo">
+              <h3>Demo: task list</h3>
+              <form id="todoForm" class="input-group mb-3" novalidate>
+                <label for="todoInput" class="visually-hidden">New task</label>
+                <input id="todoInput" class="form-control" placeholder="Add a task" maxlength="80" autocomplete="off">
+                <button class="btn btn-accent" type="submit">Add task</button>
+              </form>
+              <p id="todoError" class="text-danger small d-none" role="alert">Type a task before adding it.</p>
+              <ul id="todoList" class="todo-list"></ul>
+              <div class="d-flex justify-content-between align-items-center">
+                <span id="todoCount" class="small" role="status"></span>
+                <button id="todoClear" class="btn btn-sm btn-outline-dark" type="button">Clear completed</button>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-5">
+            <div class="explain">
+              <h3>How it works</h3>
+              <p>Tasks live in an array of objects. When you submit the form, JavaScript validates the input, adds an object, saves the array to <code>localStorage</code> and redraws the list.</p>
+              <h3>What it demonstrates</h3>
+              <ul>
+                <li>Variables, arrays, objects and functions.</li>
+                <li>Events: <code>submit</code>, <code>click</code> and <code>change</code>.</li>
+                <li>DOM manipulation with <code>createElement</code> and <code>textContent</code>, which also keeps user input safe.</li>
+                <li>Validation with a clear error message.</li>
+                <li>Persistence: reload the page and your tasks remain.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p class="mb-0">CET138 Full Stack Development · Assignment 1 · Built with HTML, CSS, Bootstrap and JavaScript.</p>
+    </div>
+  </footer>
+
+  <div class="modal fade" id="demoModal" tabindex="-1" aria-labelledby="demoModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header"><h2 class="modal-title fs-5" id="demoModalLabel">A Bootstrap modal</h2><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button></div>
+        <div class="modal-body">This dialog needs no custom JavaScript: two data attributes open and close it.</div>
+        <div class="modal-footer"><button type="button" class="btn btn-accent" data-bs-dismiss="modal">Got it</button></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
